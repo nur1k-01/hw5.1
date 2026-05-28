@@ -1,23 +1,23 @@
-.services{
+.services {
     margin-bottom: 115px;
 }
 
-.services .service-header{
+.services .service-header {
     display: flex;
     justify-content: space-between;
 }
 
-.services .service-header h2{
+.services .service-header h2 {
     width: 400px;
 }
 
-.services .service-header .header-description{
+.services .service-header .header-description {
     display: flex;
     gap: 31px;
 }
 
 
-.services .service-header .header-description button{
+.services .service-header .header-description button {
     background-color: #00A4E5;
     padding: 11px 29px;
     color: white;
@@ -25,14 +25,40 @@
     transition: .3s all;
 }
 
-.services .service-header .header-description button:hover{
+.services .service-header .header-description button:hover {
     background-color: transparent;
     color: #00A4E5;
     border: 1px solid #00A4E5;
 }
 
-.services .service-items{
+.services .services-items {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 28px;
+}
+
+.services-items {
+    margin-top: 40px;
+}
+
+.service-item {
+    width: 295px;
+    height: 330px;
+    padding: 38px 23px;
+    background-color: #FFFFFF;
+    border: 2px solid #E6E6E6;
+}
+
+.service-title {
+    width: 221px;
+    margin-top: 25px;
+    font-size: 15px;
+    color: #48555B;
+}
+
+.service-text {
+    width: 215px;
+    margin-top: 13px;
+    font-size: 13px;
+    color: #48555B;
 }
